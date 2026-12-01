@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-11-30T08:43:19.263028+00:00",
+  "guncellendi_utc": "2026-12-01T02:38:08.341345+00:00",
   "aday_sayilari": {
     "canli": 817,
     "filmler": 114,
@@ -13,8 +13,8 @@
   "basarili_kaynaklar": [
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Türkiye",
-      "kayit": 183
+      "kaynak": "IPTV-org Azerbaycan",
+      "kayit": 7
     },
     {
       "tur": "canli",
@@ -23,18 +23,13 @@
     },
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Azerbaycan",
-      "kayit": 7
-    },
-    {
-      "tur": "canli",
       "kaynak": "Ömer Denizhan Türkiye",
       "kayit": 326
     },
     {
-      "tur": "filmler",
-      "kaynak": "Kanal D Evde Sinema",
-      "kayit": 59
+      "tur": "canli",
+      "kaynak": "IPTV-org Türkiye",
+      "kayit": 183
     },
     {
       "tur": "filmler",
@@ -47,14 +42,9 @@
       "kayit": 35
     },
     {
-      "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
-    },
-    {
-      "tur": "diziler",
-      "kaynak": "Teve2 Diziler",
-      "kayit": 2600
+      "tur": "filmler",
+      "kaynak": "Kanal D Evde Sinema",
+      "kayit": 59
     },
     {
       "tur": "diziler",
@@ -63,13 +53,23 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
+      "kaynak": "Teve2 Diziler",
+      "kayit": 2600
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "Show TV Diziler",
+      "kayit": 913
     },
     {
       "tur": "diziler",
       "kaynak": "NOW Diziler",
       "kayit": 1915
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
     }
   ],
   "hatalar": [
