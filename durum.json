@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-04T08:03:26.615991+00:00",
+  "guncellendi_utc": "2026-12-04T20:59:42.082987+00:00",
   "aday_sayilari": {
     "canli": 800,
     "filmler": 114,
@@ -18,18 +18,13 @@
     },
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Türkiye",
-      "kayit": 183
+      "kaynak": "Ömer Denizhan Türkiye",
+      "kayit": 326
     },
     {
       "tur": "canli",
       "kaynak": "IPTV-org Almanya",
       "kayit": 286
-    },
-    {
-      "tur": "canli",
-      "kaynak": "Ömer Denizhan Türkiye",
-      "kayit": 326
     },
     {
       "tur": "filmler",
@@ -43,6 +38,11 @@
     },
     {
       "tur": "diziler",
+      "kaynak": "Show TV Diziler",
+      "kayit": 913
+    },
+    {
+      "tur": "diziler",
       "kaynak": "Kanal D Diziler",
       "kayit": 2661
     },
@@ -52,14 +52,14 @@
       "kayit": 59
     },
     {
-      "tur": "diziler",
-      "kaynak": "NOW Diziler",
-      "kayit": 1915
+      "tur": "canli",
+      "kaynak": "IPTV-org Türkiye",
+      "kayit": 183
     },
     {
       "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
+      "kaynak": "NOW Diziler",
+      "kayit": 1915
     },
     {
       "tur": "diziler",
