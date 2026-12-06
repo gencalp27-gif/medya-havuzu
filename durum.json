@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-05T20:42:15.814587+00:00",
+  "guncellendi_utc": "2026-12-06T07:49:43.633550+00:00",
   "aday_sayilari": {
     "canli": 801,
     "filmler": 114,
@@ -27,19 +27,14 @@
       "kayit": 7
     },
     {
-      "tur": "canli",
-      "kaynak": "Ömer Denizhan Türkiye",
-      "kayit": 326
-    },
-    {
       "tur": "filmler",
       "kaynak": "PuhuTV Filmler",
       "kayit": 20
     },
     {
-      "tur": "filmler",
-      "kaynak": "Kanal D Evde Sinema",
-      "kayit": 59
+      "tur": "canli",
+      "kaynak": "Ömer Denizhan Türkiye",
+      "kayit": 326
     },
     {
       "tur": "filmler",
@@ -47,14 +42,19 @@
       "kayit": 35
     },
     {
-      "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
+      "tur": "filmler",
+      "kaynak": "Kanal D Evde Sinema",
+      "kayit": 59
     },
     {
       "tur": "diziler",
       "kaynak": "Kanal D Diziler",
       "kayit": 2661
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "Show TV Diziler",
+      "kayit": 913
     },
     {
       "tur": "diziler",
