@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-12-06T20:43:30.934850+00:00",
+  "guncellendi_utc": "2026-12-07T08:36:14.099832+00:00",
   "aday_sayilari": {
-    "canli": 801,
+    "canli": 803,
     "filmler": 114,
     "diziler": 10121
   },
@@ -13,18 +13,28 @@
   "basarili_kaynaklar": [
     {
       "tur": "canli",
+      "kaynak": "IPTV-org Türkiye",
+      "kayit": 186
+    },
+    {
+      "tur": "canli",
       "kaynak": "IPTV-org Almanya",
       "kayit": 286
     },
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Türkiye",
-      "kayit": 184
+      "kaynak": "IPTV-org Azerbaycan",
+      "kayit": 7
+    },
+    {
+      "tur": "filmler",
+      "kaynak": "PuhuTV Filmler",
+      "kayit": 20
     },
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Azerbaycan",
-      "kayit": 7
+      "kaynak": "Ömer Denizhan Türkiye",
+      "kayit": 326
     },
     {
       "tur": "filmler",
@@ -37,9 +47,14 @@
       "kayit": 59
     },
     {
-      "tur": "filmler",
-      "kaynak": "PuhuTV Filmler",
-      "kayit": 20
+      "tur": "diziler",
+      "kaynak": "Kanal D Diziler",
+      "kayit": 2661
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "NOW Diziler",
+      "kayit": 1915
     },
     {
       "tur": "diziler",
@@ -48,23 +63,8 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "Kanal D Diziler",
-      "kayit": 2661
-    },
-    {
-      "tur": "canli",
-      "kaynak": "Ömer Denizhan Türkiye",
-      "kayit": 326
-    },
-    {
-      "tur": "diziler",
       "kaynak": "TRT 1 Arşiv",
       "kayit": 2032
-    },
-    {
-      "tur": "diziler",
-      "kaynak": "NOW Diziler",
-      "kayit": 1915
     },
     {
       "tur": "diziler",
