@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-10T03:21:08.514797+00:00",
+  "guncellendi_utc": "2026-12-10T23:08:59.913883+00:00",
   "aday_sayilari": {
     "canli": 803,
     "filmler": 114,
@@ -13,11 +13,6 @@
   "basarili_kaynaklar": [
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Türkiye",
-      "kayit": 188
-    },
-    {
-      "tur": "canli",
       "kaynak": "IPTV-org Almanya",
       "kayit": 284
     },
@@ -28,8 +23,8 @@
     },
     {
       "tur": "canli",
-      "kaynak": "Ömer Denizhan Türkiye",
-      "kayit": 326
+      "kaynak": "IPTV-org Türkiye",
+      "kayit": 188
     },
     {
       "tur": "filmler",
@@ -40,6 +35,11 @@
       "tur": "filmler",
       "kaynak": "NOW Filmler",
       "kayit": 35
+    },
+    {
+      "tur": "canli",
+      "kaynak": "Ömer Denizhan Türkiye",
+      "kayit": 326
     },
     {
       "tur": "filmler",
@@ -58,8 +58,8 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
+      "kaynak": "NOW Diziler",
+      "kayit": 1915
     },
     {
       "tur": "diziler",
@@ -68,8 +68,8 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "NOW Diziler",
-      "kayit": 1915
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
     }
   ],
   "hatalar": [
