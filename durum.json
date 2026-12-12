@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-11T15:24:57.935731+00:00",
+  "guncellendi_utc": "2026-12-12T09:46:33.924347+00:00",
   "aday_sayilari": {
     "canli": 803,
     "filmler": 114,
@@ -32,14 +32,24 @@
       "kayit": 20
     },
     {
+      "tur": "canli",
+      "kaynak": "Ömer Denizhan Türkiye",
+      "kayit": 326
+    },
+    {
+      "tur": "filmler",
+      "kaynak": "Kanal D Evde Sinema",
+      "kayit": 59
+    },
+    {
       "tur": "filmler",
       "kaynak": "NOW Filmler",
       "kayit": 35
     },
     {
-      "tur": "canli",
-      "kaynak": "Ömer Denizhan Türkiye",
-      "kayit": 326
+      "tur": "diziler",
+      "kaynak": "Kanal D Diziler",
+      "kayit": 2661
     },
     {
       "tur": "diziler",
@@ -53,23 +63,13 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "Kanal D Diziler",
-      "kayit": 2661
-    },
-    {
-      "tur": "filmler",
-      "kaynak": "Kanal D Evde Sinema",
-      "kayit": 59
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
     },
     {
       "tur": "diziler",
       "kaynak": "Teve2 Diziler",
       "kayit": 2600
-    },
-    {
-      "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
     }
   ],
   "hatalar": [
