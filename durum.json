@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-13T04:41:16.537031+00:00",
+  "guncellendi_utc": "2026-12-13T21:57:52.675799+00:00",
   "aday_sayilari": {
     "canli": 807,
     "filmler": 114,
@@ -37,9 +37,9 @@
       "kayit": 326
     },
     {
-      "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
+      "tur": "filmler",
+      "kaynak": "NOW Filmler",
+      "kayit": 35
     },
     {
       "tur": "filmler",
@@ -48,13 +48,8 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "Kanal D Diziler",
-      "kayit": 2661
-    },
-    {
-      "tur": "filmler",
-      "kaynak": "NOW Filmler",
-      "kayit": 35
+      "kaynak": "Show TV Diziler",
+      "kayit": 913
     },
     {
       "tur": "diziler",
@@ -63,13 +58,18 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "NOW Diziler",
-      "kayit": 1915
+      "kaynak": "Teve2 Diziler",
+      "kayit": 2600
     },
     {
       "tur": "diziler",
-      "kaynak": "Teve2 Diziler",
-      "kayit": 2600
+      "kaynak": "Kanal D Diziler",
+      "kayit": 2661
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "NOW Diziler",
+      "kayit": 1915
     }
   ],
   "hatalar": [
