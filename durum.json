@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-16T08:42:34.470821+00:00",
+  "guncellendi_utc": "2026-12-16T21:14:43.886994+00:00",
   "aday_sayilari": {
     "canli": 805,
     "filmler": 114,
@@ -42,14 +42,14 @@
       "kayit": 35
     },
     {
-      "tur": "filmler",
-      "kaynak": "Kanal D Evde Sinema",
-      "kayit": 59
-    },
-    {
       "tur": "diziler",
       "kaynak": "Show TV Diziler",
       "kayit": 913
+    },
+    {
+      "tur": "filmler",
+      "kaynak": "Kanal D Evde Sinema",
+      "kayit": 59
     },
     {
       "tur": "diziler",
@@ -63,13 +63,13 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "Teve2 Diziler",
-      "kayit": 2600
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
     },
     {
       "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
+      "kaynak": "Teve2 Diziler",
+      "kayit": 2600
     }
   ],
   "hatalar": [
