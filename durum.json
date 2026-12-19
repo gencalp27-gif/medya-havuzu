@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-18T22:11:57.756722+00:00",
+  "guncellendi_utc": "2026-12-19T05:28:14.025684+00:00",
   "aday_sayilari": {
     "canli": 786,
     "filmler": 114,
@@ -17,16 +17,6 @@
       "kayit": 171
     },
     {
-      "tur": "canli",
-      "kaynak": "IPTV-org Almanya",
-      "kayit": 284
-    },
-    {
-      "tur": "canli",
-      "kaynak": "IPTV-org Azerbaycan",
-      "kayit": 7
-    },
-    {
       "tur": "filmler",
       "kaynak": "PuhuTV Filmler",
       "kayit": 20
@@ -42,9 +32,14 @@
       "kayit": 35
     },
     {
-      "tur": "diziler",
-      "kaynak": "Kanal D Diziler",
-      "kayit": 2661
+      "tur": "canli",
+      "kaynak": "IPTV-org Azerbaycan",
+      "kayit": 7
+    },
+    {
+      "tur": "canli",
+      "kaynak": "IPTV-org Almanya",
+      "kayit": 284
     },
     {
       "tur": "filmler",
@@ -53,18 +48,23 @@
     },
     {
       "tur": "diziler",
+      "kaynak": "Kanal D Diziler",
+      "kayit": 2661
+    },
+    {
+      "tur": "diziler",
       "kaynak": "Show TV Diziler",
       "kayit": 913
     },
     {
       "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
+      "kaynak": "NOW Diziler",
+      "kayit": 1915
     },
     {
       "tur": "diziler",
-      "kaynak": "NOW Diziler",
-      "kayit": 1915
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
     },
     {
       "tur": "diziler",
