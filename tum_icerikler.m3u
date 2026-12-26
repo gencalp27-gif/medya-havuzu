@@ -533,6 +533,8 @@ https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
 http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.tr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" tvg-language="" group-title="06 | ÇOCUK",Cartoon Network (Turkiye)
 http://176.65.153.40:6002/play/a013/index.m3u8
+#EXTINF:-1 tvg-id="CartoonitoMENA.uk@Turkiye" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" tvg-language="" group-title="06 | ÇOCUK",Cartoonito MENA Turkiye (1080p)
+http://edge02.cdn.omxx.net/live/tr/tr/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJr.tr@SD" tvg-logo="https://www.dsmart.com.tr/api/v1/public/images/kanallar/disneyjr.png" tvg-language="" group-title="06 | ÇOCUK",Disney Jr. (Turkiye) (1080p) [Geo-blocked]
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-id="MinikaCocuk.tr@SD" tvg-logo="https://i.imgur.com/VCywMTv.png" tvg-language="" group-title="06 | ÇOCUK",Minika Cocuk (720p)
@@ -607,6 +609,8 @@ https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="PowerTurkTV.tr@SD" tvg-logo="https://i.imgur.com/9OPoXQG.png" tvg-language="" group-title="07 | MÜZİK",PowerTurk TV (720p)
 https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8
+#EXTINF:-1 tvg-id="RadyoGunes.tr@SD" tvg-logo="https://www.radyogunes.com/radiodns/logos/gunes-fm-600x600.png" tvg-language="" group-title="07 | MÜZİK",Radyo Gunes (360p)
+https://hls.radyogunes.com/live-video/visual.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i0.wp.com/resim.yayins.com/muzik/dreamturk.png" tvg-language="" group-title="07 | MÜZİK",TR:DREAM TURK HD
 http://europlayiptv.de/live/alinihsan/da9Cmdy3n2/d4500390-758d-40b5-be0a-3973c9cceb57.m3u
 #EXTINF:-1 tvg-id="" tvg-logo="https://i0.wp.com/resim.yayins.com/ek1/kralpop.png" tvg-language="" group-title="07 | MÜZİK",TR:KRAL POP HD
@@ -1011,6 +1015,8 @@ https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8
 https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AltenburgTV.de@SD" tvg-logo="https://i.imgur.com/3JriZGR.png" tvg-language="" group-title="10 | YABANCI",Altenburg TV (1080p)
 https://58de7a369a9c4.streamlock.net/abgtv/abgtv_1080p/playlist.m3u8
+#EXTINF:-1 tvg-id="SWRFernsehenRheinlandPfalz.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/SWR_Logo_2023.svg/960px-SWR_Logo_2023.svg.png" tvg-language="" group-title="10 | YABANCI",Android 17; SM-S936B Build/CP2A.260605.016; wy) AppleWebkit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36  group-title= Undefined ,SWR Fernsehen Rheinland-Pfalz HD (576p) [Geo-blocked]
+https://mcdn.swr.de/swr/swrrpd/master540p-1600.m3u8
 #EXTINF:-1 tvg-id="AnewZTV.az@SD" tvg-logo="https://i.imgur.com/Lwgdbuu.png" tvg-language="" group-title="10 | YABANCI",AnewZ TV
 http://svln.li/anewz.m3u8
 #EXTINF:-1 tvg-id="ANIMALKINGDOM.de@SD" tvg-logo="" tvg-language="" group-title="10 | YABANCI",ANIMAL KINGDOM (720p)
@@ -1213,6 +1219,8 @@ http://94.130.48.67:8042/stream/49/index.m3u8
 http://94.130.48.67:8042/stream/55/index.m3u8
 #EXTINF:-1 tvg-id="SkySportTopEvent.de@SD" tvg-logo="https://i.imgur.com/kQ6cVNx.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/156.0.0.0 Safari/537.36  group-title= Sports ,Sky Sport Top Event
 http://94.130.48.67:8042/stream/50/index.m3u8
+#EXTINF:-1 tvg-id="One.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= Entertainment ,One (Germany) HD (360p) [Geo-blocked]
+https://mcdn-one.ard.de/ardone/hls/master-360p-1200.m3u8
 #EXTINF:-1 tvg-id="WELT.de@SD" tvg-logo="https://i.imgur.com/s4TZoxx.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= News ,WELT (576p)
 https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de@HD" tvg-logo="https://i.imgur.com/wsTOcuX.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= Undefined ,Radio Bremen Fernsehen HD (360p) [Geo-blocked]
@@ -1223,6 +1231,10 @@ https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8
 https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Voxup.de@SD" tvg-logo="https://i.imgur.com/tUTspbW.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= Undefined ,Voxup (576p)
 https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="SRFernsehen.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/SR_Fernsehen_Logo_2023.svg/960px-SR_Fernsehen_Logo_2023.svg.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Version/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36  group-title= Undefined ,SR Fernsehen HD (576p) [Geo-blocked]
+https://sr-live.ard-mcdn.de/sr/live/hls/de/master540p1600.m3u8
+#EXTINF:-1 tvg-id="ARDalpha.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Verslon/4.0 Chrome/161.0.8219.7 Mobile Safari/537.36  group-title= Education ,ARD-alpha HD (576p) [Geo-blocked]
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8
 #EXTINF:-1 tvg-id="LoveThePlanet.es@DE" tvg-logo="https://i.imgur.com/RBcD49X.png" tvg-language="" group-title="10 | YABANCI",Love The Planet DE (1080p) [Geo-blocked]
 https://amg01821-amg01821c12-rlaxx-gb-10461.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MagentaMusik360.de@SD" tvg-logo="https://i.imgur.com/R74gG7U.png" tvg-language="" group-title="10 | YABANCI",MagentaMusik 360 (1080p)
