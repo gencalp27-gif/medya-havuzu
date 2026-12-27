@@ -1,9 +1,9 @@
 {
-  "guncellendi_utc": "2026-12-26T22:04:30.733053+00:00",
+  "guncellendi_utc": "2026-12-27T06:01:19.721108+00:00",
   "aday_sayilari": {
-    "canli": 801,
-    "filmler": 114,
-    "diziler": 10121
+    "canli": 476,
+    "filmler": 35,
+    "diziler": 9208
   },
   "dosya_durumlari": {
     "canli": "güncellendi",
@@ -13,28 +13,18 @@
   "basarili_kaynaklar": [
     {
       "tur": "canli",
+      "kaynak": "IPTV-org Almanya",
+      "kayit": 284
+    },
+    {
+      "tur": "canli",
       "kaynak": "IPTV-org Azerbaycan",
       "kayit": 20
     },
     {
       "tur": "canli",
       "kaynak": "IPTV-org Türkiye",
-      "kayit": 174
-    },
-    {
-      "tur": "canli",
-      "kaynak": "IPTV-org Almanya",
-      "kayit": 284
-    },
-    {
-      "tur": "canli",
-      "kaynak": "Ömer Denizhan Türkiye",
-      "kayit": 326
-    },
-    {
-      "tur": "filmler",
-      "kaynak": "PuhuTV Filmler",
-      "kayit": 20
+      "kayit": 175
     },
     {
       "tur": "filmler",
@@ -42,24 +32,9 @@
       "kayit": 35
     },
     {
-      "tur": "filmler",
-      "kaynak": "Kanal D Evde Sinema",
-      "kayit": 59
-    },
-    {
       "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
-    },
-    {
-      "tur": "diziler",
-      "kaynak": "Teve2 Diziler",
-      "kayit": 2600
-    },
-    {
-      "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
+      "kaynak": "Kanal D Diziler",
+      "kayit": 2661
     },
     {
       "tur": "diziler",
@@ -68,15 +43,40 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "Kanal D Diziler",
-      "kayit": 2661
+      "kaynak": "Teve2 Diziler",
+      "kayit": 2600
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
     }
   ],
   "hatalar": [
     {
       "tur": "canli",
+      "kaynak": "Ömer Denizhan Türkiye",
+      "hata": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "tur": "filmler",
+      "kaynak": "PuhuTV Filmler",
+      "hata": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "tur": "canli",
       "kaynak": "Legal IPTV Türkiye",
       "hata": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "tur": "filmler",
+      "kaynak": "Kanal D Evde Sinema",
+      "hata": "HTTP Error 503: Backend.max_conn reached"
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "Show TV Diziler",
+      "hata": "HTTP Error 503: Backend.max_conn reached"
     }
   ],
   "uyari": "HTTP kontrolü oynatılabilirlik garantisi değildir. Bazı bölgesel ve DRM yayınları çalışmayabilir."
