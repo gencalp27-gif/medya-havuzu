@@ -1,5 +1,5 @@
 {
-  "guncellendi_utc": "2026-12-29T07:25:35.118535+00:00",
+  "guncellendi_utc": "2026-12-29T20:10:35.220916+00:00",
   "aday_sayilari": {
     "canli": 793,
     "filmler": 114,
@@ -13,11 +13,6 @@
   "basarili_kaynaklar": [
     {
       "tur": "canli",
-      "kaynak": "IPTV-org Türkiye",
-      "kayit": 171
-    },
-    {
-      "tur": "canli",
       "kaynak": "IPTV-org Almanya",
       "kayit": 280
     },
@@ -25,6 +20,11 @@
       "tur": "canli",
       "kaynak": "IPTV-org Azerbaycan",
       "kayit": 21
+    },
+    {
+      "tur": "canli",
+      "kaynak": "IPTV-org Türkiye",
+      "kayit": 171
     },
     {
       "tur": "canli",
@@ -42,11 +42,6 @@
       "kayit": 59
     },
     {
-      "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
-    },
-    {
       "tur": "filmler",
       "kaynak": "NOW Filmler",
       "kayit": 35
@@ -58,6 +53,16 @@
     },
     {
       "tur": "diziler",
+      "kaynak": "Show TV Diziler",
+      "kayit": 913
+    },
+    {
+      "tur": "diziler",
+      "kaynak": "TRT 1 Arşiv",
+      "kayit": 2032
+    },
+    {
+      "tur": "diziler",
       "kaynak": "NOW Diziler",
       "kayit": 1915
     },
@@ -65,11 +70,6 @@
       "tur": "diziler",
       "kaynak": "Teve2 Diziler",
       "kayit": 2600
-    },
-    {
-      "tur": "diziler",
-      "kaynak": "TRT 1 Arşiv",
-      "kayit": 2032
     }
   ],
   "hatalar": [
