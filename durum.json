@@ -1,7 +1,7 @@
 {
-  "guncellendi_utc": "2026-12-30T23:39:52.667328+00:00",
+  "guncellendi_utc": "2026-12-31T06:51:51.955770+00:00",
   "aday_sayilari": {
-    "canli": 795,
+    "canli": 797,
     "filmler": 114,
     "diziler": 10121
   },
@@ -13,18 +13,18 @@
   "basarili_kaynaklar": [
     {
       "tur": "canli",
+      "kaynak": "IPTV-org Azerbaycan",
+      "kayit": 21
+    },
+    {
+      "tur": "canli",
       "kaynak": "IPTV-org Türkiye",
       "kayit": 171
     },
     {
       "tur": "canli",
       "kaynak": "IPTV-org Almanya",
-      "kayit": 282
-    },
-    {
-      "tur": "canli",
-      "kaynak": "IPTV-org Azerbaycan",
-      "kayit": 21
+      "kayit": 284
     },
     {
       "tur": "filmler",
@@ -42,9 +42,9 @@
       "kayit": 59
     },
     {
-      "tur": "diziler",
-      "kaynak": "Show TV Diziler",
-      "kayit": 913
+      "tur": "filmler",
+      "kaynak": "NOW Filmler",
+      "kayit": 35
     },
     {
       "tur": "diziler",
@@ -53,8 +53,8 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "NOW Diziler",
-      "kayit": 1915
+      "kaynak": "Show TV Diziler",
+      "kayit": 913
     },
     {
       "tur": "diziler",
@@ -63,13 +63,13 @@
     },
     {
       "tur": "diziler",
-      "kaynak": "Teve2 Diziler",
-      "kayit": 2600
+      "kaynak": "NOW Diziler",
+      "kayit": 1915
     },
     {
-      "tur": "filmler",
-      "kaynak": "NOW Filmler",
-      "kayit": 35
+      "tur": "diziler",
+      "kaynak": "Teve2 Diziler",
+      "kayit": 2600
     }
   ],
   "hatalar": [
