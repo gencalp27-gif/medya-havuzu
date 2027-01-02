@@ -1225,6 +1225,8 @@ http://94.130.48.67:8042/stream/49/index.m3u8
 http://94.130.48.67:8042/stream/55/index.m3u8
 #EXTINF:-1 tvg-id="SkySportTopEvent.de@SD" tvg-logo="https://i.imgur.com/kQ6cVNx.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/156.0.0.0 Safari/537.36  group-title= Sports ,Sky Sport Top Event
 http://94.130.48.67:8042/stream/50/index.m3u8
+#EXTINF:-1 tvg-id="One.de@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/One_2022.svg/960px-One_2022.svg.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= Entertainment ,One (Germany) HD (576p) [Geo-blocked]
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
 #EXTINF:-1 tvg-id="WELT.de@SD" tvg-logo="https://i.imgur.com/s4TZoxx.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= News ,WELT (576p)
 https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de@HD" tvg-logo="https://i.imgur.com/wsTOcuX.png" tvg-language="" group-title="10 | YABANCI",like Gecko) Chrome/158.0.0.0 Safari/537.36  group-title= Undefined ,Radio Bremen Fernsehen HD (360p) [Geo-blocked]
